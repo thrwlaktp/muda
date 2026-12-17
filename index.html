@@ -503,6 +503,10 @@
         .hero-photo .frame, .day-badge .dot { animation: none; }
         .btn, .link-card, .emo-item { transition: none; }
       }
+
+      .diary:not(.expanded) > li:nth-child(n+6) { display: none; }
+      .diary-more { display: block; margin: 18px auto 0; padding: 12px 26px; border: 2px solid var(--mint); border-radius: 999px; background: transparent; color: var(--mint-deep); font: inherit; font-weight: 800; cursor: pointer; }
+      .diary-more:hover { background: var(--mint-pale); }
     </style>
   </head>
   <body>
@@ -734,6 +738,7 @@
             </article>
           </li>
         </ol>
+        <button class="diary-more" type="button" id="diaryMore" hidden>이전 일기 더보기</button>
         <p class="diary-more">내일은 어떤 옷을 입고, 어떤 구경을 하게 될까요? · · ·</p>
       </section>
     </main>
@@ -795,6 +800,10 @@
           }
         });
       })();
+    </script>
+
+    <script>
+      (function(){var list=document.querySelector('.diary');var btn=document.getElementById('diaryMore');if(!list||!btn)return;if(list.children.length>5){btn.hidden=false;}btn.addEventListener('click',function(){var open=list.classList.toggle('expanded');btn.textContent=open?'일기 접기':'이전 일기 더보기';});})();
     </script>
   </body>
 </html>
