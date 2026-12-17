@@ -5,4 +5,7 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://commuda.com/diary.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://commuda.com/emoticon.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://commuda.com/guestbook.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
 </urlset>
