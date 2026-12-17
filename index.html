@@ -857,6 +857,7 @@
         var saved=null;try{saved=localStorage.getItem('muda-lang');}catch(e){}
         var auto=(navigator.language||'ko').slice(0,2);
         apply(saved||(dict[auto]?auto:'ko'));
+        if(!saved){fetch('https://ipapi.co/json/').then(function(r){return r.json();}).then(function(d){var c=(d&&d.country_code)||'';var lang=(c==='KR')?'ko':(c==='JP')?'ja':'en';apply(lang);}).catch(function(){});}
       })();
     </script>
   </body>
