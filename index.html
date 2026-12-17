@@ -513,6 +513,18 @@
       .lang-switch button { border: 0; background: transparent; color: var(--ink-soft); font: inherit; font-size: 13px; font-weight: 800; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
       .lang-switch button.on { background: var(--mint); color: #fff; }
     </style>
+      <link rel="alternate" hreflang="ko" href="https://commuda.com/?lang=ko">
+    <link rel="alternate" hreflang="en" href="https://commuda.com/?lang=en">
+    <link rel="alternate" hreflang="ja" href="https://commuda.com/?lang=ja">
+    <link rel="alternate" hreflang="zh" href="https://commuda.com/?lang=zh">
+    <link rel="alternate" hreflang="es" href="https://commuda.com/?lang=es">
+    <link rel="alternate" hreflang="fr" href="https://commuda.com/?lang=fr">
+    <link rel="alternate" hreflang="de" href="https://commuda.com/?lang=de">
+    <link rel="alternate" hreflang="pt" href="https://commuda.com/?lang=pt">
+    <link rel="alternate" hreflang="id" href="https://commuda.com/?lang=id">
+    <link rel="alternate" hreflang="th" href="https://commuda.com/?lang=th">
+    <link rel="alternate" hreflang="vi" href="https://commuda.com/?lang=vi">
+    <link rel="alternate" hreflang="x-default" href="https://commuda.com/">
   </head>
   <body>
         <!-- ===== Hero ===== -->
@@ -853,8 +865,9 @@
         }
         var saved=null;try{saved=localStorage.getItem('muda-lang');}catch(e){}
         var auto=(navigator.language||'ko').slice(0,2);
-        apply(saved||(dict[auto]?auto:'ko'));
-        if(!saved){fetch('https://ipapi.co/json/').then(function(r){return r.json();}).then(function(d){var c=(d&&d.country_code)||'';var map={KR:'ko',JP:'ja',CN:'zh',TW:'zh',HK:'zh',SG:'zh',ES:'es',MX:'es',AR:'es',CO:'es',CL:'es',PE:'es',FR:'fr',BE:'fr',CH:'fr',CA:'fr',DE:'de',AT:'de',PT:'pt',BR:'pt',ID:'id',TH:'th',VN:'vi'};var lang=map[c]||'en';apply(lang);}).catch(function(){});}
+        var qp=new URLSearchParams(location.search).get('lang');
+        apply((qp&&(qp==='ko'||dict[qp]))?qp:(saved||(dict[auto]?auto:'ko')));
+        if(!saved&&!qp){fetch('https://ipapi.co/json/').then(function(r){return r.json();}).then(function(d){var c=(d&&d.country_code)||'';var map={KR:'ko',JP:'ja',CN:'zh',TW:'zh',HK:'zh',SG:'zh',ES:'es',MX:'es',AR:'es',CO:'es',CL:'es',PE:'es',FR:'fr',BE:'fr',CH:'fr',CA:'fr',DE:'de',AT:'de',PT:'pt',BR:'pt',ID:'id',TH:'th',VN:'vi'};var lang=map[c]||'en';apply(lang);}).catch(function(){});}
       })();
     </script>
   </body>
