@@ -1,11 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://commuda.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://commuda.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://commuda.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://commuda.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://commuda.com/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://commuda.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://commuda.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://commuda.com/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://commuda.com/?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://commuda.com/?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://commuda.com/?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://commuda.com/?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://commuda.com/"/>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://commuda.com/diary.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://commuda.com/emoticon.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://commuda.com/guestbook.html</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://commuda.com/diary.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://commuda.com/diary.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://commuda.com/diary.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://commuda.com/diary.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://commuda.com/diary.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://commuda.com/diary.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://commuda.com/diary.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://commuda.com/diary.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://commuda.com/diary.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://commuda.com/diary.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://commuda.com/diary.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://commuda.com/diary.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://commuda.com/diary.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://commuda.com/emoticon.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://commuda.com/emoticon.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://commuda.com/emoticon.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://commuda.com/emoticon.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://commuda.com/emoticon.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://commuda.com/emoticon.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://commuda.com/emoticon.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://commuda.com/emoticon.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://commuda.com/emoticon.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://commuda.com/emoticon.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://commuda.com/emoticon.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://commuda.com/emoticon.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://commuda.com/emoticon.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://commuda.com/guestbook.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://commuda.com/guestbook.html?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://commuda.com/guestbook.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://commuda.com/guestbook.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://commuda.com/guestbook.html?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://commuda.com/guestbook.html?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://commuda.com/guestbook.html?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://commuda.com/guestbook.html?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://commuda.com/guestbook.html?lang=pt"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://commuda.com/guestbook.html?lang=id"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://commuda.com/guestbook.html?lang=th"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://commuda.com/guestbook.html?lang=vi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://commuda.com/guestbook.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
