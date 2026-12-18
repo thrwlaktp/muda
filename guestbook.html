@@ -1,6 +1,36 @@
 <!doctype html>
 <html lang="ko">
   <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FMN1S66S1P"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-FMN1S66S1P');
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var u;
+        try { u = new URL(a.href); } catch (err) { return; }
+        var h = u.hostname;
+        var t = (a.textContent || '').trim().slice(0, 100);
+        if (h.indexOf('instagram.com') > -1) {
+          gtag('event', 'social_click', { platform: 'instagram', link_url: a.href });
+        } else if (h.indexOf('tiktok.com') > -1) {
+          gtag('event', 'social_click', { platform: 'tiktok', link_url: a.href });
+        } else if (h.indexOf('threads.com') > -1 || h.indexOf('threads.net') > -1) {
+          gtag('event', 'social_click', { platform: 'threads', link_url: a.href });
+        } else if (h === 'line.me' || h.slice(-8) === '.line.me') {
+          var n = a.querySelector('h3');
+          gtag('event', 'emoticon_click', { emoticon_name: n ? n.textContent.trim() : t, link_url: a.href });
+        } else if (u.pathname === '/emoticon.html' && t.indexOf('LINE') > -1) {
+          gtag('event', 'emoticon_click', { emoticon_name: t, link_url: a.href });
+        } else if (h.indexOf('gumroad.com') > -1 || h.indexOf('payhip.com') > -1 || h.indexOf('etsy.com') > -1 || h.indexOf('kmong.com') > -1) {
+          gtag('event', 'shop_click', { item_name: t || u.pathname, link_url: a.href });
+        }
+      });
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
@@ -110,6 +140,7 @@ form.addEventListener("submit",function(e){
  btn.disabled=true;msg.textContent="보내는 중…";
  fetch(FORM_URL,{method:"POST",mode:"no-cors",body:body}).then(function(){
   msg.textContent="고마워요! 응원이 등록됐어요 🌱";
+  if(window.gtag)gtag("event","guestbook_submit");
   var card=document.createElement("div");card.className="gb-card";
   card.innerHTML="<b>"+esc(name)+"</b><p>"+esc(text)+"</p>";
   if(list.firstChild&&list.firstChild.textContent.indexOf("아직 응원")>-1)list.innerHTML="";
