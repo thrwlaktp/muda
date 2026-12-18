@@ -554,10 +554,10 @@
 // FORM_URL 예: https://docs.google.com/forms/d/e/XXXX/formResponse
 // ENTRY_NICKNAME / ENTRY_MESSAGE 예: entry.123456789 (폼 항목 ID)
 // SHEET_CSV_URL: 구글 시트 '웹에 게시' .csv 주소
-var FORM_URL = "";
-var ENTRY_NICKNAME = "";
-var ENTRY_MESSAGE = "";
-var SHEET_CSV_URL = "";
+var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSejyg5zdTj5OAh7oFDmmq_4voumZdl5Ityb2c9sGJk_gNaD7A/formResponse";
+var ENTRY_NICKNAME = "entry.888696115";
+var ENTRY_MESSAGE = "entry.260162898";
+var SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1mxtneWQLKQsgA9sm_FLF-ukFF5zg8n1c83xFuTfgtQg/gviz/tq?tqx=out:csv";
 var form=document.getElementById("gbForm"),msg=document.getElementById("gbMsg"),list=document.getElementById("gbList"),btn=document.getElementById("gbSubmit");
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function parseCSV(text){
@@ -568,7 +568,8 @@ function parseCSV(text){
   else if(c==","){row.push(cur);cur=""}
   else if(c=="
 "){row.push(cur);rows.push(row);row=[];cur=""}
-  else if(c!="")cur+=c;
+  else if(c!="
+")cur+=c;
  }
  if(cur!==""||row.length){row.push(cur);rows.push(row)}
  return rows;
@@ -601,8 +602,13 @@ form.addEventListener("submit",function(e){
  body.append(ENTRY_MESSAGE,text);
  btn.disabled=true;msg.textContent="보내는 중…";
  fetch(FORM_URL,{method:"POST",mode:"no-cors",body:body}).then(function(){
-  msg.textContent="고마워요! 응원이 등록됐어요 🌱 (목록 반영까지 잠시 걸릴 수 있어요)";
-  form.reset();btn.disabled=false;setTimeout(load,3000);
+  msg.textContent="고마워요! 응원이 등록됐어요 🌱";
+  var card=document.createElement("div");card.className="gb-card";
+  card.innerHTML="<b>"+esc(name)+"</b><p>"+esc(text)+"</p>";
+  if(list.firstChild&&list.firstChild.textContent.indexOf("아직 응원")>-1)list.innerHTML="";
+  if(list.firstChild&&list.firstChild.textContent.indexOf("연결 준비")>-1)list.innerHTML="";
+  list.insertBefore(card,list.firstChild);
+  form.reset();btn.disabled=false;setTimeout(load,4000);
  }).catch(function(){msg.textContent="전송에 실패했어요. 잠시 후 다시 시도해 주세요.";btn.disabled=false});
 });
 load();
