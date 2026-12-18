@@ -542,3 +542,11 @@ img{max-width:100%;height:auto}
 .pay-brand{font-weight:900;letter-spacing:.01em}
 .pay-price{font-weight:800;opacity:.82}
 @media (prefers-color-scheme: dark){.btn-applepay{border-color:rgba(255,255,255,.45)}}
+
+/* simple buttons 2026-12-18 */
+.shop-card .btn{border-radius:12px;box-shadow:none;min-height:48px;padding:12px 20px;font-size:1rem}
+.shop-card .btn:hover{transform:none}
+.shop-card .btn-insta{background:var(--mint-pale);color:var(--mint-deep);box-shadow:none}
+@media (prefers-color-scheme: dark){.shop-card .btn-insta{color:var(--mint)}}
+.shop-card .btn-applepay,.shop-card .btn-paypal{box-shadow:none}
+.shop-card .btn-secondary-cta{box-shadow:none}
