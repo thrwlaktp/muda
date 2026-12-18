@@ -532,3 +532,13 @@ img{max-width:100%;height:auto}
  .compare{font-size:.86rem}
  .compare th,.compare td{padding:9px 8px}
 }
+
+/* payment buttons 2026-12-18: Apple Pay=Etsy, PayPal=Payhip */
+.pay-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0 8px}
+.pay-row .btn{flex:1 1 210px;max-width:300px;justify-content:center;box-sizing:border-box;border-radius:14px;min-height:56px;font-size:1.05rem}
+.btn-applepay{background:#000;color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.btn-paypal{background:#ffc439;color:#003087;box-shadow:0 8px 22px rgba(255,196,57,.35)}
+.btn-paypal .pay-brand{font-style:italic;color:#003087}
+.pay-brand{font-weight:900;letter-spacing:.01em}
+.pay-price{font-weight:800;opacity:.82}
+@media (prefers-color-scheme: dark){.btn-applepay{border-color:rgba(255,255,255,.45)}}
