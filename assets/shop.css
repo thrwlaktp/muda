@@ -487,3 +487,5 @@
     html{scroll-behavior:smooth}section{scroll-margin-top:72px}
 .topnav{position:sticky;top:0;z-index:40;display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:12px;background:rgba(234,255,245,.9);backdrop-filter:blur(8px)}.topnav a{padding:6px 10px;border-radius:999px;font-weight:800;color:var(--ink);text-decoration:none;background:var(--surface);border:1px solid var(--line)}.topnav a.on{background:var(--mint);color:#fff}.topnav a{display:inline-flex;flex-direction:column;align-items:center;gap:2px;white-space:nowrap;min-width:52px}.nav-label{font-size:11px;line-height:1.1;font-weight:800}@media(max-width:480px){.topnav{gap:4px;padding:10px 6px}.topnav a{min-width:0;padding:6px 7px}.topnav img{width:30px!important;height:30px!important}}
 /* dark contrast fix 2026-12-18 */@media (prefers-color-scheme: dark){.topnav{background:rgba(12,35,30,.92)!important}.topnav a.on,.emo-filter button.on,.lang-switch button.on,.copy-btn,.copy-btn.done,.tag.new,.diary li.latest .day-dot{color:#06231c!important}.concept .hl{color:#173b33}}
+
+img{max-width:100%;height:auto}

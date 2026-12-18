@@ -499,3 +499,5 @@
 .gb-card p{margin:6px 0 0;color:#173b33;white-space:pre-wrap;word-break:break-word}
 @media(prefers-color-scheme:dark){.gb-form{background:#16362e;color:#e8f6f0;border-color:#2fbf9b}.gb-form label{color:#e8f6f0}.gb-form input,.gb-form textarea{background:#0c231e;color:#e8f6f0;border-color:#2fbf9b}.gb-form input::placeholder,.gb-form textarea::placeholder{color:#a9cabe}.gb-msg{color:#c9f0e2}.gb-card{background:#16362e;color:#e8f6f0;border-color:#215144}.gb-card b{color:#7fe7c8}.gb-card p{color:#e8f6f0}.gb-card time{color:#a9cabe}}
 /* dark contrast fix 2026-12-18 */@media (prefers-color-scheme: dark){.topnav{background:rgba(12,35,30,.92)!important}.topnav a.on,.emo-filter button.on,.lang-switch button.on,.copy-btn,.copy-btn.done,.tag.new,.diary li.latest .day-dot{color:#06231c!important}.concept .hl{color:#173b33}}
+
+img{max-width:100%;height:auto}
