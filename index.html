@@ -209,13 +209,15 @@
 
     <script>
       (function () {
-        // Day counter: Day 1 = 2026-12-15
-        var start = new Date(2026, 11, 15);
-        var now = new Date();
-        var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-        var day = Math.floor((today - start) / 86400000) + 1;
-        if (day >= 1) {
-          document.getElementById("dayBadge").textContent = "Day " + day + " · 성장 중";
+        // Day counter: Day 1 = 2026-12-15 (Asia/Seoul)
+        var start = Date.UTC(2026, 11, 15);
+        var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+        var ymd = {};
+        parts.forEach(function (p) { ymd[p.type] = Number(p.value); });
+        var day = Math.floor((Date.UTC(ymd.year, ymd.month - 1, ymd.day) - start) / 86400000) + 1;
+        var badge = document.getElementById("dayBadge");
+        if (badge && day >= 1) {
+          badge.textContent = "Day " + day + " · 성장 중";
         }
 
         // Copy invite code
