@@ -533,3 +533,18 @@ img{max-width:100%;height:auto}
  .compare{font-size:.86rem}
  .compare th,.compare td{padding:9px 8px}
 }
+
+/* growth concept 2026-12-20 */
+.growth-panel{margin-top:16px;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);padding:26px;display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:center}
+.growth-bami{background:radial-gradient(circle at 50% 38%,#2e3d6e,#141f3d);border-radius:46% 54% 52% 48%/44% 46% 54% 56%;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.growth-bami img{width:82%;height:auto}
+.growth-panel h3{margin:0 0 8px;font-size:1.15rem}
+.growth-panel p{margin:0 0 14px;color:var(--ink-soft);font-size:.98rem}
+.growth-panel p:last-child{margin-bottom:0}
+.growth-panel .growth-next{font-weight:800;color:var(--pink-deep)}
+.milestones{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 14px}
+.milestones li{background:var(--mint-pale);color:var(--mint-deep);font-weight:800;padding:6px 14px;border-radius:999px;font-size:.92rem}
+@media (prefers-color-scheme:dark){.milestones li{color:var(--mint)}}
+.milestones li.next{background:var(--pink-deep);color:#fff}
+@media (prefers-color-scheme:dark){.milestones li.next{color:#2b0a16}}
+@media (max-width:820px){.growth-panel{grid-template-columns:1fr}.growth-bami{width:min(220px,70vw);margin:0 auto}}
